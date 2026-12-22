@@ -1,0 +1,14 @@
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local Netlify folder
+.netlify/
+
+# Temp / logs
+*.log
